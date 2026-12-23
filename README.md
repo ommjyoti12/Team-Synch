@@ -1,5 +1,22 @@
 # TeamSync
 
+## 🚀 Live Demo
+
+[**Open TeamSync Application**](https://walrus-app-xw4vh.ondigitalocean.app/)
+
+## 🔐 Demo Login Credentials
+
+You can use the following credentials to log in and explore the application:
+
+- **Email:** `swaraj@gmail.com`
+- **Password:** `12345678`
+
+After logging in, you can explore the dashboard, assigned tasks, task status updates, employee management, and other features according to the account's role.
+
+**Note:** These are demo credentials. Please avoid using them for personal or sensitive information.
+
+---
+
 TeamSync is a full-stack employee and task management platform with role-based dashboards for administrators and employees. It provides authentication, employee management, department organization, task tracking, dashboards, attendance, profile, settings, chat, and document pages.
 
 ## Features
@@ -158,14 +175,16 @@ Vite will normally start the application at `http://localhost:5173`.
 
 Use two terminals:
 
+**Terminal 1 - Backend**
+
 ```bash
-# Terminal 1 - backend
 cd team-sync-backend-main
 node server.js
 ```
 
+**Terminal 2 - Frontend**
+
 ```bash
-# Terminal 2 - frontend
 cd final_project_Frontend-main
 npm run dev
 ```
